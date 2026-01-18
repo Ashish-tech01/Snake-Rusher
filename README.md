@@ -1,0 +1,1 @@
+Snake Game C A lightweight, terminal-based implementation of the classic Snake game written in C. This project demonstrates core systems programming concepts, including dynamic state management using structs, pointer manipulation, and random number generation for game mechanics. Features include real-time score tracking, collision detection, and responsive controls.
